@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.5; }
+body { margin: 0; }
+main { max-width: 34rem; margin: auto; padding: 1.25rem; }
+input, button { font: inherit; padding: .6rem .8rem; border-radius: .5rem; border: 1px solid #888; }
+button { background: #176b45; color: #fff; border-color: #176b45; cursor: pointer; }
+.row { display: flex; gap: .5rem; }
+.row input { flex: 1; min-width: 0; }
+.secondary { margin-top: .5rem; }
+#card { border: .3rem solid var(--level, #888); border-radius: 1rem; padding: 1rem; }
+#aqi { font-size: 3rem; display: block; }
+#label { font-weight: 700; }
+#forecast { list-style: none; padding: 0; }
+#forecast li { border-left: .6rem solid var(--level); padding: .2rem .6rem; margin-bottom: .4rem; }
+footer { margin-top: 2rem; font-size: .85rem; }

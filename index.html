@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Environmental: check your air</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Check your air</h1>
+  <p>Air quality in plain language, for any city.</p>
+
+  <form id="search">
+    <label for="city">City</label>
+    <div class="row">
+      <input id="city" required placeholder="e.g. Vancouver" autocomplete="address-level2">
+      <button>Check</button>
+    </div>
+  </form>
+  <button id="locate" class="secondary" type="button">Use my location</button>
+
+  <p id="status" role="status"></p>
+
+  <section id="result" hidden>
+    <h2 id="place"></h2>
+    <div id="card">
+      <strong id="aqi"></strong>
+      <span id="label"></span>
+      <p id="advice"></p>
+      <small id="pm"></small>
+    </div>
+    <h3>Forecast: highest AQI each day</h3>
+    <ul id="forecast"></ul>
+  </section>
+
+  <section>
+    <h2>Ways to help</h2>
+    <ul>
+      <li>Walk, bike or take transit for short trips when the air is safe.</li>
+      <li>Avoid backyard burning and needless engine idling.</li>
+      <li>Check on neighbours who are older or have breathing trouble on smoky days.</li>
+    </ul>
+    <p><a href="learn.html">How this project explores AI</a></p>
+  </section>
+
+  <footer>Modelled estimates from <a href="https://open-meteo.com/">Open-Meteo</a>. Follow official local advisories for health decisions.</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
